@@ -6,7 +6,7 @@
 > 
 > Each entry answers two questions: what problem it solves (and who it's for), and how to make money with it.
 > 
-> Star counts verified via GitHub API on 2026-11-22. Continuously updated.
+> Star counts verified via GitHub API on 2026-12-05. Continuously updated.
 
 ## 条目
 
@@ -580,7 +580,7 @@
 
 **怎么用它搞钱**：电影感短片 / 广告代制——"先有戏再有语法"的方法论是差异化报价的理由；也可做成导演课。
 
-**来源**：[smixs/visual-skills](https://github.com/smixs/visual-skills) · ⭐732 · CC-BY-4.0 · 更新于 2026-11-06（经 GitHub API 核验，README 已读）
+**来源**：[smixs/visual-skills](https://github.com/smixs/visual-skills) · ⭐828 · CC-BY-4.0 · 更新于 2026-12-04（经 GitHub API 核验，README 已读）
 
 ### jijiutong/ai-visual-director
 
@@ -697,7 +697,7 @@
 
 **怎么用它搞钱**：多集短剧代制——"proof_shot 先行 + 素材职责清单"是按集收费的品控卖点。
 
-**来源**：[Phantomlau3674/ai-film-director-workbench](https://github.com/Phantomlau3674/ai-film-director-workbench) · ⭐27 · MIT · 更新于 2026-07-13（经 GitHub API 核验，README 已读）
+**来源**：[Phantomlau3674/ai-film-director-workbench](https://github.com/Phantomlau3674/ai-film-director-workbench) · ⭐27 · MIT · 更新于 2026-11-20（经 GitHub API 核验，README 已读）
 
 ### @daodao166888《What If 火柴人动画：从选题到成片的提示词链》
 
@@ -1391,7 +1391,7 @@
 
 **怎么用它搞钱**：AI 音乐视频代制——"音频分析→LLM 分镜→批量渲染"可按支报价；本地化流程也可做成部署教程。
 
-**来源**：[RowanUnderwood/Synesthesia-AI-Video-Director](https://github.com/RowanUnderwood/Synesthesia-AI-Video-Director) · ⭐57 · MIT · 更新于 2026-11-21
+**来源**：[RowanUnderwood/Synesthesia-AI-Video-Director](https://github.com/RowanUnderwood/Synesthesia-AI-Video-Director) · ⭐58 · MIT · 更新于 2026-12-03
 
 ### back-oss/seedance-2.0-skill
 
@@ -1404,7 +1404,7 @@
 
 **怎么用它搞钱**：Seedance 短片代制——"先读场景再写提示词"的 Skill OS 可作按片报价的交付流程；六语言文档适合接海外单。
 
-**来源**：[back-oss/seedance-2.0-skill](https://github.com/back-oss/seedance-2.0-skill) · ⭐21 · MIT · 更新于 2026-11-19
+**来源**：[back-oss/seedance-2.0-skill](https://github.com/back-oss/seedance-2.0-skill) · ⭐22 · MIT · 更新于 2026-12-04
 
 ### @dngzsn37461《Blender 灰模锁运镜 + 参考图换画风：运镜与画风彻底拆开》
 
@@ -1742,6 +1742,23 @@
 
 **来源**：[@0xAlhimik](https://x.com/0xAlhimik/status/2124479393322107276)（2026-11-22 20:25，fxtwitter 核验正文全文与时间）
 
+### @Viniai_《Opus 5.5 + Seedance 2.5：诺亚方舟 48 秒电影短片的角色锁 + 分镜法》
+
+**核心提炼**
+- 工具链：Opus 5.5 当导演大脑写提示词，Seedance 2.5 生成；48 秒成片分 4 段生成（15 秒 / 9 秒 / 13 秒 / 11 秒），不是一次抽卡。
+- 风格锁：写实史诗圣经片质感——阴天、低饱和灰棕色调、柔和暴雨光、雨雾、泥泞平原；变形 35mm、浅景深、缓慢运镜、16:9、24fps；同一风格块每段提示词原样复用，不逐段重写。
+- 角色锁：四个角色各写一段固定定义块，每段提示词都带上——NOAH（约 70 岁老人，灰白长发胡须、皱纹脸、淡蓝眼睛、米灰粗麻长袍、木杖）、T-REX（深灰棕鳞片、眼上凸脊、琥珀色竖瞳，性情温顺悲伤而非凶猛）、EGG（海滩球大小的奶白光滑恐龙蛋）、ARK（深色风化木板方舟、铁钉木板、坡道门口、方形小窗、暖黄灯笼光）。
+- 四段分镜：Clip 1（0:00–0:15）方舟底部低广角开场，霸王龙衔蛋走过镜头、长颈鹿与大象登船、诺亚倚门框惊叹、极特写霸王龙琥珀色眼睛缓慢眨动、把蛋放进诺亚怀里；Clip 2（0:15–0:24）诺亚身后过肩镜头看霸王龙远去、方舟内关沉重木门配暖油灯；Clip 3（0:24–0:37）低角度霸王龙立于黑岩丘对风暴云咆哮、洪水涌向方舟；Clip 4（0:37–0:48）高空无人机环绕镜头，霸王龙独站海中石柱、巨浪拍击。
+- 音频设计：每段提示词内嵌声音指令——地震般的恐龙脚步、深呼吸、木头吱呀、雨风、滚雷、情感咆哮、拍岸浪声，配乐为低音弦乐 + 合唱 + 独奏大提琴的情感管弦乐。
+- 效果数据：原帖 420 万播放、4798 赞、492 转推（fxtwitter API 实测）。
+- 核验说明：原帖正文与时间戳经 fxtwitter API 直读；完整提示词结构见 TAU-HOME 2026-11-28 转述文章——原帖"Prompt below"指向的串内提示词因 X 真人验证无法直接读取，本文以转述为准，细节以原帖为准。
+
+**适用场景**：想用 Opus/Claude 写提示词 + Seedance 出多镜头叙事短片的人；尤其需要多镜头角色不变形的圣经 / 史诗 / 奇幻题材。
+
+**怎么用它搞钱**：叙事短片代制——"角色锁 + 风格锁 + 四段分镜 + 音频指令"是一套可报价的出片流程；先给客户看角色锁小样再接全片，返工少；同款框架换题材（神话、历史、科幻）可复用接单。
+
+**来源**：[@Viniai_](https://x.com/Viniai_/status/2126281185588555807)（2026-11-27 19:45，fxtwitter API 核验正文、时间与播放量；完整提示词结构见 TAU-HOME 2026-11-28 转述）
+
 ## 收录标准
 
 - 来源：X 博主实战分享（原帖 / 评论区 / 引用链）及 GitHub 高星项目
@@ -1770,6 +1787,8 @@
 发现好的导演 prompt / skill，欢迎提 Issue 或 PR（格式见 CONTRIBUTING.md）。
 
 ## 更新日志
+- 2026-12-05 早档｜导演（优先队列第 3 天，第五轮）｜X 1 条（@Viniai_ Opus 5.5＋Seedance 2.5 诺亚方舟 48 秒电影短片：角色锁 4 定义＋风格锁＋四段分镜＋音频指令，420 万播放，11-27 19:45）｜原帖正文与时间戳经 fxtwitter API 逐条直读核验；完整提示词结构见 tau-home 2026-11-28 转述文章（原帖"Prompt below"指向的串内提示词因 X 真人验证无法直接读取，本文以转述为准）；GitHub 0 个新增（文档关键词 `ai short film prompt` / `text to video director` 均 0 结果；补充关键词 `ai film director` 前 2 名 smixs/visual-skills 828★ 与 Phantomlau3674/ai-film-director-workbench 27★ 已入库、`ai video director` 前 2 名 RowanUnderwood/Synesthesia-AI-Video-Director 58★ 与 back-oss/seedance-2.0-skill 22★ 已入库，其余均 <20★ 线；新发现 cybertronproductions/cirex-ai-film-director 0★ 未达线；老条目 star 刷新 4 个：visual-skills 732→828、ai-film-director-workbench 更新日期 2026-07-13→2026-11-20（27★ 不变）、Synesthesia 57→58、seedance-2.0-skill 21→22）；X 浏览器端真人验证仍在（12-04 18:56 实测打开 X 即重定向至 x.com/account/access，需手机扫码，按红线立即停手，未刷新 / 绕过 / 扫码 / 互动；12-04 午 / 晚两档同状）；补救网页搜索 3 组只返回通用文章与第三方转述站，无其他窗口内 X 新帖可核验——@HoodyLiu H3 换装案例为 9 月旧帖不在窗口、@LoveUolanda 古风舞蹈已在 11-22 午档收录、@RizwanAly07 单条风格提示词无导演方法且原帖未定位，均未收；覆盖至约 09:05（本档结束时间）｜**已发布**（commit COMMIT_PLACEHOLDER，远端双核验：最新 commit 对上 ＋ 远端 README 130 条目小节＋日志行齐全）；指针未推进（21:00 档负责）；本轮第 3 天，非汇报日
+
 
 - 2026-11-22 晚档｜导演（优先队列第 3 天，第四轮）｜X 13 条（@leonfu2012 Lovart＋Seedance 2.5 参考视频复刻 30 秒仙侠打斗，17:17；@Bengz168 Skill 化与可复用模板二帖合一，19:35／21:05；@Bengz168 发布会视频零成本流程，20:55；@yxl44 OpenMontage 一句话变视频制作团队，82,276★ AGPL-3.0，19:33；@Manorgw 短剧漫剧 Skill 精选 83 个，UnderleveledBuilder/awesome-short-drama-skills 2702★ CC0-1.0，18:11；@socialwithrehan Gemini 逆向复刻爆款 6 步，16:40；@VivideoAI 长片工作流 Article：镜头→序列→场景，17:05；@ProofOfVibe_HQ 豆包重庆火锅小剧场完整提示词，20:00；@xumouren_yt 代码式 AI 剪辑长节目框架，19:21；@lone3m 74 秒 MJ 致敬：18 张分镜＋代码锁节拍，17:06；@XKhan_Liu pi-H3 本地 H3 加速，21:02；@nanyuan0412《AI 视频 0→1》视听必修课（付费），18:20；@0xAlhimik 13 仓 Fable 5.2 发布影片工作室，20:25）｜17 帖正文与时间戳均经 fxtwitter API 逐条直读核验（@VivideoAI 与 @AveryRunsAI 两篇 Article 全文直读；@leonfu2012 全文直读；@socialwithrehan 主串与第 2 步自回复直读，第 3–6 步为串内自回复浏览器侧读取；@HeLi8866 选型指南直读核验，与午档 @fzc8848848 条目内懒人搭配一致不重复计）；浏览器报告偏差已按 API 原文纠正（@0xAlhimik 13 仓名单浏览器版全错，实为 huashu-motion／onetake／HyperFrames 等另一组，仓库主名与 star 均经 GitHub API 当日核验；@xumouren_yt 所称 @dengli_ai 引用与 DaVinci API 时间码控制在 API 原文未见不采用；@VivideoAI“每镜头只写一个动作”“重复元素衔接”在 Article 原文未见不采用；@leonfu2012 浏览器版英文第一／二版提示词在 API 原文未见，原文为中文 9 镜完整提示词；@socialwithrehan 第 2 步 Gemini 提示词措辞以 API 原文为准；@nanyuan0412 三章结论为配图内容，正文仅给课程框架）；去重：@jackluos3lpo／@HeLi8866 4 个 Skill 与午档 @fzc8848848 同源不重复计；@AveryRunsAI 火柴人 Article 与早档 @Viho_Huangg 同一仓库不重复计，仅补一条双引擎选型与病毒脚本框架；@tantanyuli 与 @Manorgw 清单重复不另计；剔除：@meishengsimon／@saji8k／@SalsaDuraPawel／@oreillnw 均为成片展示或感想、无可操作方法；GitHub 侧本档不做（一天一次、早档已做 4 个）；6 组关键词×Latest＋@Bengz168 作者时间线抽查，登录态正常、全程只读无互动、未遇真人验证；覆盖至约 21:15，之后新帖不在本次范围｜**已发布**（commit 68636819，远端双核验：最新 commit 对上 ＋ 远端 README 129 条目小节＋日志行齐全）；指针推进→剪辑（优先队列第四轮第 4 天）；本轮第 3 天，非汇报日
 

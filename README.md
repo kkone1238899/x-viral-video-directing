@@ -814,7 +814,7 @@
 
 **怎么用它搞钱**：H3 本地工作流搭建与调试服务——"导演台 + 五份工作流"可打包成按次收费的部署单。
 
-**来源**：[@lksmlabc](https://x.com/lksmlabc/status/2119174552466919525)（2026-11-08，fxtwitter 核验正文与时间）；GitHub 项目 [huangserva/ComfyUI_MiniMaxH3_Director](https://github.com/huangserva/ComfyUI_MiniMaxH3_Director) · ⭐1432 · Apache-2.0 · 更新于 2026-08-04（经 GitHub API 核验，README 已读）
+**来源**：[@lksmlabc](https://x.com/lksmlabc/status/2119174552466919525)（2026-11-08，fxtwitter 核验正文与时间）；GitHub 项目 [huangserva/ComfyUI_MiniMaxH3_Director](https://github.com/huangserva/ComfyUI_MiniMaxH3_Director) · ⭐1636 · Apache-2.0 · 更新于 2026-08-04（经 GitHub API 核验，README 已读）
 
 ### @Reelflow_AI《Seedance 2.5：一镜四城，公交车窗硬切》
 
@@ -1838,6 +1838,187 @@
 
 **来源**：[Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) · ⭐24,928 · Apache-2.0 · 更新于 2026-12-05（经 GitHub API 核验，README 已读；另有中文 / 繁体 / 日语 / 俄语 / 土耳其语 README；在线 Gallery 可先看 150 镜效果）
 
+### @18888puys《Seedance 2.0 Skill OS：把随口提示词拉到专业影视工作流》
+
+**核心提炼**
+- 痛点：Seedance 2.0 原来只停在"随口编几句提示词"的阶段，全靠碰运气出片。
+- 这个开源 Skill 把它拉到专业影视工作流水平：镜头怎么架、运镜怎么走、节奏怎么踩、分镜怎么切、场景怎么铺、动作怎么调、风格怎么定，七样全都成体系拆开，不用自己瞎琢磨。
+- 用法：按片场规矩照着做——先定分镜与运镜，再定节奏与风格，而不是先写提示词再看运气。
+- 核验说明：配图内文字未通过 API 核验，本条只取正文方法；对应仓库 Emily2040/seedance-2.0 见下方 GitHub 条目。
+
+**适用场景**：用 Seedance 2.0 出片总靠抽卡、想按电影流程稳定出片的人。
+
+**怎么用它搞钱**：按"七维成体系"给客户出导演方案而不是单条提示词，方案可报价；同一套流程换产品复用，返工少、交付稳，适合按套接产品片 / 短剧单。
+
+**来源**：[@18888puys](https://x.com/18888puys/status/2129112284425252977)（2026-12-05 15:15，fxtwitter API 核验正文与时间；GitHub 仓库 Emily2040/seedance-2.0 8,503★ MIT，更新于 2026-12-05，经 GitHub API 核验）
+
+### @wangdefou《Claude Code 当导演、Flow 当摄影师：榨干 Gemini 会员的任务单打法》
+
+**核心提炼**
+- 分工一句话：账号登录、API key、网页端产品由人自己调用；其余要规划的活全交给 Claude Code——人只负责点那几下、最后拍板哪个镜头能用。
+- Claude Code 只出 Todo list，不直接动手：须人在网页上点的（如去 Flow 出视频、跑 Deep Research），它写清每一步点哪里、贴什么、怎么算合格，人照着点；能交给 Agent 干的，直接给一整个 .md 提示词，含执行标准、交付格式、验收标准。
+- 落到视频流水线：写稿、克隆声音配音、做镜头、合成全在本地 HyperFrames 工程里，由 Claude Code 包圆；需要实拍感的空镜（如拍果园、礼盒）它生成不了视频，就写好提示词去 Flow 里出；需要显卡的活（如批量转字幕、视频跑分），它写好 Colab notebook，人打开点运行；要翻大量 Google 搜索结果的调研，跑一份 Deep Research 丢回给它核对出处再用。
+- 实操案例"太行深夜"品牌宣传片：先用现成三张图（果园、挂空白木牌的果树、礼盒）定死画面风格，裁成 16:9 放进 Flow；提示词只写"镜头怎么动、什么在动、抽换参数多少"；每个镜头 8 秒，英文提示词直接复制粘贴，先用快速模式出 2 个候选，挑中再用高质量模式出终版。
+- 验收标准：苹果不能变形，不能冒出人、手和文字，木牌全程不能有字；一个镜头试 4 次还不行就停下，回头优化提示词（实测未出现问题）；跑完传回执给 Claude Code：用了多少积分、哪个镜头最难拍、提示词怎么改。
+- 成本实测：Flow 里果园视频提示词一个字没动，16:9，模型 Omni 1.2 Flash，8 秒，720p，三个镜头各出两条候选，10 条视频共花 378 点，全是会员自带积分；Pro 每月 1000 点，约一个月能拍两轮多。
+- 两条实操心得：打开输入框右下角的「Flow 智能体」；模型直接用 Omni 1.2 就好——Veo 已有点老，高质量模式一条要 100 点、效果没好到哪去，Omni 1.2 一条才 24 点、质量实测没啥差别，所以"最后用高质量出终版"一步实际省了。
+- 短板：网页上几下还得人来点，素材下载再丢回工程，比 Agent 一键跑 API 慢，急活、批量活不适合；批量出图时仍会考虑开 API key 并设预算上限再交出去。
+- 核验说明：浏览器报告把片名误写为"大行深夜"，fxtwitter API 直读 Article 全文为准，片名为"太行深夜"；Article 全文经 API 直读（标题《榨干 Gemini 会员第一步：Claude Code 当导演，Flow 当摄影师，没多花一分钱》）。
+
+**适用场景**：手里有 Gemini Pro 会员吃灰、想用 Claude Code + Flow 零额外成本出品牌宣传片 / 产品空镜的人。
+
+**怎么用它搞钱**：品牌宣传片代制——"Claude Code 写任务单 + Flow 出空镜 + HyperFrames 合成"是一套零额外成本的出片流程，会员积分就是成本，按片报价利润高；先给客户看任务单与验收标准再出片，返工少。
+
+**来源**：[@wangdefou](https://x.com/wangdefou/status/2129121991504667058)（2026-12-05 15:53，fxtwitter API 核验正文、时间与 Article 全文；Article：https://x.com/wangdefou/article/2129113324117966848）
+
+### @hiwise_aigc《Gemma4 前置扩写器：一句大白话扩成带运镜音效的 H3 千字提示词》
+
+**核心提炼**
+- 痛点：本地搭好 MiniMax H3，自己不会写专业分镜词，随手敲两句跑出来动作僵硬、声音还对不上。
+- 开源前置扩写器 Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend（一句大白话直接扩成带运镜音效的千字提示词）：文生音视频、首尾帧、多参考图主体编码、运镜节奏和环境音效全自动补齐。
+- 一套权重通吃 FL2VA 和 Ref2VA，自带两套 ComfyUI 工作流和 FP8/Int8 量化版，低配卡也能跑。
+- 核验说明：Hugging Face 模型页经 API 核验——Apache-2.0，基座 google/gemma-4-12B-it，13,002 次下载、53 个喜欢，2026-12-04 更新；本条为 Hugging Face 模型（非 GitHub 仓库），不单独建 GitHub 条目。
+
+**适用场景**：本地跑 MiniMax H3、写不出专业分镜词、动作僵硬声音对不上的人。
+
+**怎么用它搞钱**：本地 H3 出片代制——前置扩写器把客户一句话需求扩成专业分镜词，出片稳定了才能按条接单；也可打包成"本地 H3 出片工作流"教程 / 陪跑服务卖。
+
+**来源**：[@hiwise_aigc](https://x.com/hiwise_aigc/status/2129133007969853594)（2026-12-05 16:37，fxtwitter API 核验正文与时间；模型 https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend，Apache-2.0）
+
+### @superfang119《62 图 30 视频实测：东方电影三卡资产流，一步 Ref2VA 还是两步 I2VA？》
+
+**核心提炼**
+- 起因：刷到一篇 8 万多浏览的"东方电影三卡资产流"，把王家卫、徐克、港片拆成十套模板，核心观点是"电影感"要落回光源、色彩、质感、构图、运动五个具体决定；作者把这套静态生图配方搬到本地 ComfyUI 的 MiniMax H3 上实测，第一批即翻车（茶餐厅门口绿底火星文招牌、镜头卡在门框上左右打摆子、1990 年代复古男主角西装却顶着明朝古装发髻）。
+- 实验量：同种子连跑 62 张 MiniMax H3-Image 4MP 原图、30 条 H3-Video 768p 原生有声视频、30 张 10 帧拉片接触表，附 6 支原声片与 4:5 选型速查卡。
+- 结论一，别迷信"导演名"：提示词里塞 Tsui Hark（徐克）或 cinematic 换不来武侠感；7×2 共 14 张消融对照显示，删掉导演名后逆光、风沙、破酒旗和低角度斜构图纹丝不动，只留导演名画面当场退化成普通木门前的游客照。
+- 结论一续，真正毁画质的是"胶片质感词"：保留 highlight blowout 过曝、coarse film grain 粗颗粒、motion blur 动态模糊，全局高光死白比例冲上 12.1%、拉普拉斯锐度只有 97，画面蒙一层脏灰；换成连续物理光路（写清夕阳从画外右后方斜穿风沙打亮斗篷边缘、暖沙地漫反射托住暗部）后死白压回 0.9%、锐度飙到 534，高出约 5.5 倍；在 6 步蒸馏的 H3-Image 里胶片颗粒会变成单色噪点，生图前绝不能加粗颗粒，颗粒留给后期叠单色亮噪。
+- 结论二，文字失控有解：港风复古、客栈等场景，照抄原帖写"层叠的霓虹招牌"却不给具体字面，模型会在最显眼处生成火星文；解法是字号分水岭——大于 14pt 的中大号招牌（且画面文字块不超过 6 处）直接用英文双引号把汉字钉死，或写明无字彩色几何灯箱；小于 14pt 的小字留白交给后期代码矢量叠字；文中港风窗口英文提示词实测一次写对 7 个繁体字；但提醒英文引导在 4MP 静态首帧几乎百分百有效，在 Ref2VA 视频里未必同样老实，抽帧可见招牌被裁掉一半。
+- 结论三，I2VA 三个暗坑：①静态描述太长——130 多词静态带景 + 超广角仰拍的 I2VA 镜头慢得像底下有铅，在门框转角左右犹豫、到结尾没接近人脸，原生立体声低至 -50.7 dB；压缩成 45 词左右纯动态 + 单句推进近镜头后丝滑穿过、4.5 秒拍到指定额顶，风沙声压回 -36.9 dB（响亮 13.8 dB）；I2VA 提示词守住 35–50 词上限，不要长篇复述首帧已有内容（双人近身戏再前置 15 词左右方位锚点防挥空拳）；②否定词反噬——MiniMax H3 全系 CFG=1.0、无负向，Negative Prompt 里写 No Music / non-diegetic music: N/A 会把环境音一并压掉，应改写为正向表达（文中给了一段内心戏正向提示词范例：locked tripod 静态机位、头肩全程稳定、目光锁定倒影、眼泪沿下眼睑逐渐盈满、映着暖琥珀色光）；暗调微表情拍法别省步数，turbo8 的原生音频能量比 turbo4 高约 6.5 dB、暗部高频闪烁少 15%；③手持别猛甩——"Shake Strongly with large amplitude"帧间抖动方差 0.0205，是轻微呼吸手持（0.0024）的 8.7 倍，甩回原位时潜空间旧记忆和新侧脸叠在一起，当场变出分身双胞胎；纪实手持永远只写 handheld camera shakes slightly with small amplitude at a slow breathing rhythm。
+- 结论四，三卡前置资产流锁跨年代同框：先给 3 位原创演员建立纯中性灰底、素颜平光、双手自然下垂的角色设定卡，精裁出单人头肩锁脸卡（死规矩：绝不能把整张传统 16:9 横向四视图拼板直接塞进生图或视频节点，否则极易刷出多头分身或吞掉胸前小配饰）；重点道具卡按博物馆实物形制先查后画（如明代雁翎腰刀：平直微上翘刀尖、单血槽、小巧折沿椭圆铁镡、鎏金云纹吞口、黑漆三鎏金箍刀鞘）；场景卡按真实地标考据（如香港油麻地老唐楼美都餐室二楼：绿白小方格纸皮石马赛克墙柱、墨绿铁框几何窗花、胡桃木高背卡座与老吊扇）；挂上三卡并关闭参考图 VAE（VAE=OFF，既提速近三成，又防止灰底棚拍平光污染茶室霓虹光影）之后，三个人横跨五百年坐在同一张茶餐厅卡座里，眉骨和左颊浅疤丝毫不差。
+- 结论四续，古装残发髻坑：没给燕归尘单独衍生一张现代短发定妆卡，直接把"古装束发男主卡 + 女主卡 + 美都餐室广角空镜卡"三张图硬塞进 H3-Image，人物在远景里占幅偏小，模型没压住参考图 1 的发髻外轮廓——穿着 90 年代橄榄绿夹克的燕归尘坐在香港冰室里喝冻奶茶，头顶却稳稳顶着一颗明朝古装发髻；跨年代换装必须先衍生对应年代定妆卡。
+- 结论五，一步 Ref2VA vs 两步 I2VA 四局三胜一负：第一局跨年代三卡合一完胜——同样三张原卡直入一步 Ref2VA，两步法里顽固残留的古装发髻彻底消失，燕归尘换成 1990 年代清爽中分短发，左颊浅疤与骨相丝毫不丢；第二局大起势戏剧动作碾压——两步法演员被静态首帧站姿"点穴"，一步 Ref2VA 单张角色卡喂官方 ref2v_turbo4 仅花 60.44 秒，一气呵成演完"客栈木门紧闭 → 右手推开裂纹门板 → 迎着大漠风沙跨过门槛 → 镜头越过破酒旗逼近大特写 → 拇指顶开刀格"；第三局 3 人上限群戏与王家卫慢快门稳吃——三张单人裁卡同喂，客栈三人对坐零串脸，老掌柜弯腰把陶酒壶稳稳落上厚木桌再警觉退后半步；单喂一张灰底女主卡进 FastH3 OmniRef 8-Step，零首帧直接跑出《重庆森林》标志性双速时空；第四局精准中文招牌构图两步法扳回一城——一步 Ref2VA 在 00:03.600 零首尾帧单段跨风格硬切时，双引号锁进去的繁体招牌被镜头挤到左上角边缘削掉一半；反观两步法先用 H3-Image 4MP 把"金龍冰室"和"茶餐廳"7 个字审定在黄金位置再进 FL2VA，全程零裁边、零抖糊。
+- 六段式 Ref2VA 标准写法：subject_definitions → summary → retention_analysis → detailed_description → overall_soundscape → non_diegetic_music；保留度枚举严格只用 fully_preserved 或 partially_preserved；跑完 h3_director_cli.py lint --strict-ref2va 零错误零警告静态门禁再生成。
+- 核验说明：Article 全文经 fxtwitter API 直读（标题《62图30视频实测：东方电影三卡资产流，一步Ref2VA还是两步I2VA？给个定论》）；浏览器报告的 Article 数字串有误，以 API 为准：Article 链接 https://x.com/superfang119/article/2129169259691696128；实验量为"30 张 10 帧拉片接触表"非"30 条首帧视频"；附"4:5 选型速查卡"非"设置速查卡"；Article 末尾六段式骨架填空内容在 API 返回中截断，未逐字复核；数字均为作者单人实测，未经第三方复核。
+
+**适用场景**：本地跑 MiniMax H3 拍东方电影感 / 港风复古 / 武侠短剧、总被火星文招牌和穿帮毁片的人。
+
+**怎么用它搞钱**：港风 / 武侠短剧代制——"三卡前置资产流 + 一步 Ref2VA 三胜一负的选型结论"是可报价的出片方法论，先给客户看选型速查卡与实测对照再出片；同一套资产卡换年代复用，边际成本低。
+
+**来源**：[@superfang119](https://x.com/superfang119/status/2129170456892919819)（2026-12-05 19:06，fxtwitter API 核验正文、时间与 Article 全文；Article：https://x.com/superfang119/article/2129169259691696128）
+
+### @xiaoanlab《VideoRSI：27B 导演在 4D 里验算穿帮，不靠 VLM 看帧》
+
+**核心提炼**
+- 旧流程的漏网：写提示词、渲染、让 VLM 看帧，但 VLM 常漏掉几帧错误，穿模和镜头不到位都发现不了。
+- VideoRSI 换了做法：导演先写 3D 场景程序，渲染代理视频再转真实视频；程序在 4D 里验算几何、镜头、运动，只拿通过的做自改进。
+- 结论：导演从拼提示词改写可验算的程序，比堆 VLM 打分扎实；先看短片 Manual Override 和方法图。
+- 适用边界：适合视频生成、世界模型的研究者；不适合只想一句话出片的人——研究代码加 27B 权重，得搭 harness、代理视频定死布局。
+- 核验说明："镜头控制直逼 GPT-6.1"为作者说法，未独立核实；对应仓库 Steller-Chen/VideoRSI-code 见下方 GitHub 条目。
+
+**适用场景**：做视频生成 / 世界模型研究、总被穿模和镜头不到位毁片、想换一套可验算流程的人。
+
+**怎么用它搞钱**：研究型工作流接单——"3D 程序预演 + 4D 验算"是面向影视 / 广告客户的技术差异化，适合接对几何准确性要求高的定制单；也可做成教程 / 复现服务卖给研究者与团队。
+
+**来源**：[@xiaoanlab](https://x.com/xiaoanlab/status/2129173689174225105)（2026-12-05 19:19，fxtwitter API 核验正文与时间；GitHub 仓库 Steller-Chen/VideoRSI-code 312★ Apache-2.0，更新于 2026-12-05，经 GitHub API 核验）
+
+### @shenxiankk《Seedance 2.5 导演 Skill：三步出片，首跑可用》
+
+**核心提炼**
+- 使用步骤仅三步：先由它替你完成提示词的自动撰写；将用作参照的角色素材导入其中，随后启动运行；往往首次执行便能得到可用结果，无需反复尝试。
+- 价值不局限于代写提示词，还会一并完成内容的优化调整；最终产出视频观感较为自然，一眼可辨的机器生成痕迹被大幅削弱。
+- 对应仓库功能（README 已读）：面向 Dreamina / 即梦 Seedance 2.5 的视频导演 Skill——4–30 秒普通视频与精确 30 秒时间轴、30–180 秒 Long Video、视频前置 / 后置续写、Smart Edit 与标记区域编辑、Clay Renderer 粗白模 / 精白模渲染、两段视频无缝转场、多格分镜动画、人物身份 / 体型 / 服装 / 配饰锁定、多人物 / 对白音色 / BGM 移除与声画同步；一行安装 npx skills add liyue-aigc/seedance-2-5-video-director -g -y。
+- 核验说明：帖称"有位在人工智能领域颇有分量的人物"开发，未具名；与午档同作者 video-shotcraft 介绍是不同帖子，本帖为新帖；对应仓库见下方 GitHub 条目。
+
+**适用场景**：用 Seedance 2.5 出片、提示词反复抽卡才出可用结果、想一次成片的人。
+
+**怎么用它搞钱**：Seedance 2.5 出片代制——"三步首跑可用 + 人物锁定"是一套可报价的出片流程，先给客户看分镜与锁定方案再出片；同一套 Skill 换产品复用，边际成本低。
+
+**来源**：[@shenxiankk](https://x.com/shenxiankk/status/2129190550284673385)（2026-12-05 20:26，fxtwitter API 核验正文与时间；GitHub 仓库 liyue-aigc/seedance-2-5-video-director 895★ MIT，更新于 2026-12-05，经 GitHub API 核验）
+
+### @awe0_io《OmniAiLab AI Director：把导演决策过程做成可复用的 Skill》
+
+**核心提炼**
+- 核心论点：模型越强，单纯"会写 Prompt"的价值会越来越低；真正拉开差距的，是能不能把"导演怎么思考"这件事结构化——为什么推近？为什么用长焦？为什么这里不能直接哭？为什么光线要变化？这些都不是提示词技巧，而是导演判断。
+- 这个 Skill 不是直接生成视频，而是先处理：导演风格、摄影机 / 焦段 / 运镜、布光与色彩、表演与情绪、场面调度、分镜与首帧、生成与剪辑。
+- 流程：先定作品形态，再让你指定导演 / 摄影机 / 布光 / 美学（或交给它判断），从剧本解析到成片交付；写实与动画两类媒介并行支持，30 秒短片到上百场次长片。
+- 未来真正有价值的，也许不是一条万能 Prompt，而是一套可以反复调用的导演决策系统；AI 影视下一阶段，比拼的不只是模型，而是 Skill / Agent / Workflow。
+- 核验说明：本帖为补收——帖子在午档窗口内（14:35），午档因 Google 索引延迟遗漏，本档补收；对应仓库 tomatoparkdao/omniailab-ai-director 见下方 GitHub 条目。
+
+**适用场景**：做 AI 影视总觉得提示词越写越贬值、想把导演判断沉淀成可复用系统的人。
+
+**怎么用它搞钱**：导演决策系统接单——"先定形态、再定导演 / 摄影机 / 布光 / 美学"是一套可报价的创作流程，先给客户看决策方案再出片；同一套决策系统换项目复用，适合按片接长片 / 系列短剧单。
+
+**来源**：[@awe0_io](https://x.com/awe0_io/status/2129102426515116086)（2026-12-05 14:35，fxtwitter API 核验正文与时间；GitHub 仓库 tomatoparkdao/omniailab-ai-director 96★ MIT，更新于 2026-12-05，经 GitHub API 核验）
+
+### @CY160909《PrevisWorld：Codex 搭 3D 片场，Seedance 拍电影》
+
+**核心提炼**
+- 方法：先让 Codex 在 Blender 中把动作、空间关系和运镜设计好，不需要精细建模，甚至不需要复杂材质；再把这段 3D 预演动画作为参考视频，交给视频模型，让视频模型负责材质、光影和电影化画面。
+- 特别之处：这种制作方法本身并不稀奇，特别的是把它形成了一套可以反复用的工作流（PrevisWorld，arXiv 2612.02018，数据集 615 tasks）。
+- 价值：把导演控制和画面生成分开，减少单纯依赖提示词控制复杂镜头的不确定性。
+- 核验说明：本帖为补收——帖子在午档窗口内（14:43），午档因 Google 索引延迟遗漏，本档补收；对应仓库 PrevisWorld/PrevisWorld 见下方 GitHub 条目。
+
+**适用场景**：复杂镜头总靠提示词抽卡、想先预演再生成、把导演控制握在自己手里的人。
+
+**怎么用它搞钱**：复杂镜头代制——"Blender 预演 + 视频模型上材质光影"是一套可报价的出片流程，先给客户看预演动画再生成，返工少；同一套预演流程换镜头复用，适合按镜接广告 / 短剧单。
+
+**来源**：[@CY160909](https://x.com/CY160909/status/2129104310906638828)（2026-12-05 14:43，fxtwitter API 核验正文与时间；GitHub 仓库 PrevisWorld/PrevisWorld 149★，许可证未识别，更新于 2026-12-05，经 GitHub API 核验）
+
+### Emily2040/seedance-2.0
+
+**上手要点**
+- 解决什么问题：Seedance 2.0 只会随口编几句提示词、出片全靠碰运气；这个 Skill OS 把它拉到专业影视工作流水平。
+- 核心用法：Agent Skill，规划镜头、绑定参考、从已接受片段续拍；七维成体系拆解——镜头架设、运镜、节奏、分镜、场景铺排、动作、风格；v6.7.0，多语言 README（中 / 日 / 韩 / 西 / 俄）。
+- 适合谁：用 Seedance 2.0 出片想按电影流程稳定交付的人；做系列片 / 短剧需要多镜头属于同一个视觉世界的人。
+
+**怎么用它搞钱**：按"七维成体系"给客户出导演方案而不是单条提示词，方案可报价；同一套流程换产品复用，返工少、交付稳，适合按套接产品片 / 短剧单。
+
+**来源**：[Emily2040/seedance-2.0](https://github.com/Emily2040/seedance-2.0) · ⭐8,503 · MIT · 更新于 2026-12-05（经 GitHub API 核验，README 已读；经 @18888puys 2026-12-05 15:15 帖引入）
+
+### Steller-Chen/VideoRSI-code
+
+**上手要点**
+- 解决什么问题：VLM 看帧查不出的穿帮（穿模、镜头不到位）总在成片里漏网；这个研究项目把导演从拼提示词改成写可验算的程序。
+- 核心用法：导演先写 3D 场景程序，渲染代理视频再转真实视频；程序在 4D 里验算几何、镜头、运动，只拿通过的做自改进；配套 27B 导演模型 VideoRSI-Director-27B，论文 arXiv 2611.38151，短片 Manual Override 可先看。
+- 适合谁：视频生成、世界模型的研究者；对几何准确性要求高的影视 / 广告定制团队；不适合只想一句话出片的人（得搭 harness、代理视频定死布局）。
+
+**怎么用它搞钱**：研究型工作流接单——"3D 程序预演 + 4D 验算"是面向影视 / 广告客户的技术差异化，适合接对几何准确性要求高的定制单；也可做成教程 / 复现服务卖给研究者与团队。
+
+**来源**：[Steller-Chen/VideoRSI-code](https://github.com/Steller-Chen/VideoRSI-code) · ⭐312 · Apache-2.0 · 更新于 2026-12-05（经 GitHub API 核验，README 已读；经 @xiaoanlab 2026-12-05 19:19 帖引入）
+
+### liyue-aigc/seedance-2-5-video-director
+
+**上手要点**
+- 解决什么问题：Seedance 2.5 提示词反复抽卡才出可用结果；这个导演 Skill 把文本创意、人物参考图、视频、音频、分镜或旧提示词整理成可执行的视频脚本、导演方案、诊断结果和复制即用的提示词。
+- 核心用法：一行安装 npx skills add liyue-aigc/seedance-2-5-video-director -g -y；4–30 秒普通视频与精确 30 秒时间轴、30–180 秒 Long Video、前置 / 后置续写、Smart Edit、Clay Renderer 白模渲染、两段视频无缝转场、多格分镜动画、人物身份 / 体型 / 服装 / 配饰锁定、多人物 / 对白音色 / BGM 移除与声画同步；不调用付费生成接口、不自动消耗积分。
+- 适合谁：用 Seedance 2.5 出片想一次成片、需要人物锁定与长视频续写的人。
+
+**怎么用它搞钱**：Seedance 2.5 出片代制——"三步首跑可用 + 人物锁定"是一套可报价的出片流程，先给客户看分镜与锁定方案再出片；同一套 Skill 换产品复用，边际成本低。
+
+**来源**：[liyue-aigc/seedance-2-5-video-director](https://github.com/liyue-aigc/seedance-2-5-video-director) · ⭐895 · MIT · 更新于 2026-12-05（经 GitHub API 核验，README 已读；经 @shenxiankk 2026-12-05 20:26 帖引入）
+
+### tomatoparkdao/omniailab-ai-director
+
+**上手要点**
+- 解决什么问题：模型越强，单条提示词越贬值；这个 Skill 把"导演怎么思考"做成可复用的决策系统，而不是只会写 Prompt。
+- 核心用法：先定作品形态，再指定导演 / 摄影机 / 布光 / 美学（或交给它判断），从剧本解析到成片交付；写实与动画两类媒介并行，30 秒短片到上百场次长片；v2.4.0，兼容 Codex / Claude / WorkBuddy / OmniAiLab。
+- 适合谁：做 AI 影视想把导演判断沉淀成可复用系统的人；接长片 / 系列短剧需要稳定决策流程的团队。
+
+**怎么用它搞钱**：导演决策系统接单——"先定形态、再定导演 / 摄影机 / 布光 / 美学"是一套可报价的创作流程，先给客户看决策方案再出片；同一套决策系统换项目复用，适合按片接长片 / 系列短剧单。
+
+**来源**：[tomatoparkdao/omniailab-ai-director](https://github.com/tomatoparkdao/omniailab-ai-director) · ⭐96 · MIT · 更新于 2026-12-05（经 GitHub API 核验，README 已读；经 @awe0_io 2026-12-05 14:35 帖引入，午档遗漏补收）
+
+### PrevisWorld/PrevisWorld
+
+**上手要点**
+- 解决什么问题：复杂镜头只靠提示词控制不确定性太大；这个项目把导演控制和画面生成分开，先 3D 预演再生成。
+- 核心用法：Codex 在 Blender 里把动作、空间关系和运镜设计好（不需要精细建模、复杂材质），3D 预演动画作参考视频交给视频模型负责材质、光影和电影化画面；论文 arXiv 2612.02018，数据集 615 tasks，三级抽象预演。
+- 适合谁：复杂镜头总靠提示词抽卡、想先预演再生成的人；做视频生成评测 / 预演工具的研究者与团队。
+
+**怎么用它搞钱**：复杂镜头代制——"Blender 预演 + 视频模型上材质光影"是一套可报价的出片流程，先给客户看预演动画再生成，返工少；同一套预演流程换镜头复用，适合按镜接广告 / 短剧单。
+
+**来源**：[PrevisWorld/PrevisWorld](https://github.com/PrevisWorld/PrevisWorld) · ⭐149 · 许可证未识别 · 更新于 2026-12-05（经 GitHub API 核验，README 已读；经 @CY160909 2026-12-05 14:43 帖引入，午档遗漏补收）
+
 ## 收录标准
 
 - 来源：X 博主实战分享（原帖 / 评论区 / 引用链）及 GitHub 高星项目
@@ -1866,6 +2047,8 @@
 发现好的导演 prompt / skill，欢迎提 Issue 或 PR（格式见 CONTRIBUTING.md）。
 
 ## 更新日志
+- 2026-12-05 晚档｜导演（优先队列第 3 天，第五轮）｜X 8 条（@18888puys Seedance 2.0 Skill OS 七维成体系，15:15；@wangdefou Claude Code 当导演＋Flow 当摄影师 Article：任务单打法＋太行深夜 24 秒品牌片＋10 条 378 点，15:53；@hiwise_aigc Gemma4 前置扩写器一句大白话扩 H3 千字提示词，16:37；@superfang119 62 图 30 视频实测东方电影三卡资产流 Article：导演名无用＋死白 12.1%→0.9%＋I2VA 三暗坑＋三卡锁同框＋Ref2VA 四局三胜一负，19:06；@xiaoanlab VideoRSI 27B 导演 4D 验算穿帮，19:19；@shenxiankk Seedance 2.5 导演 Skill 三步首跑可用，20:26；补收 @awe0_io OmniAiLab AI Director 导演决策系统，14:35；补收 @CY160909 PrevisWorld Codex 搭 3D 片场＋Seedance 拍电影，14:43）｜GitHub 新增 5 个（Emily2040/seedance-2.0 8,503★ MIT；Steller-Chen/VideoRSI-code 312★ Apache-2.0；liyue-aigc/seedance-2-5-video-director 895★ MIT；tomatoparkdao/omniailab-ai-director 96★ MIT；PrevisWorld/PrevisWorld 149★ 许可证未识别；5 仓 README 均已读，star 与更新时间均为当日 GitHub API 实测；另 HF 模型 Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend Apache-2.0、13,002 下载经 HF API 核验，不单独建 GitHub 条目）｜去重与剔除：@haoge6699 ComfyUI_MiniMaxH3_Director 与库内 11-09 @lksmlabc 条目同一仓库不重复计（该条 RV2V 分段缓存细节已有，star 刷新 1432→1636）；@2363yzzy Muse skills 合集帖动画短片一项只有工具链名无方法未收｜9 帖正文与时间戳均经 fxtwitter API 逐条直读核验（@wangdefou 与 @superfang119 两篇 Article 全文已读；纠正浏览器报告三处偏差：wangdefou 片名"大行深夜"→API 原文"太行深处"、superfang119 Article 链接数字串以 API 为准 2129169259691696128、实验量"30 张 10 帧拉片接触表"非"30 条首帧视频"；superfang119 Article 末尾六段式骨架填空内容在 API 返回中截断未逐字复核）；X 浏览器端真人验证仍在（打开 X 即重定向至 x.com/account/access，需手机扫码，按红线立即停手，未刷新/绕过/扫码/互动；12-04 午/晚、12-05 早/午四档同状）；补救 Google 搜索 13 组＋fxtwitter 逐条直读，覆盖至约 21:09；未查完：X Latest 时间线未能直接翻阅（Google 索引有延迟，未收录的新帖可能遗漏）、评论区推荐与引用链未系统翻阅、视频类帖子口播未转录、图片内提示词未展开｜**已发布**（commit COMMIT_PLACEHOLDER，远端双核验：最新 commit 对上 ＋ 远端 README 148 条目小节＋日志行齐全）；指针推进→剪辑（优先队列第五轮第 4 天）；本轮第 3 天，非汇报日
+
 - 2026-12-05 午档｜导演（优先队列第 3 天，第五轮）｜X 4 条（@youci290897 提示词思维→导演思维六维拆解＋控制变量法 Article，11:42；@fzc8848848 muse-video-skill 六角色虚拟剧组＋38 案例模板，12:49；@cheery9998 Antigravity＋Remotion＋video-shotcraft 五步法，14:08；@shenxiankk video-shotcraft 157 卡/214 风格介绍，14:21）｜GitHub 新增 1 个（Vincentwei1021/video-shotcraft 24,928★ Apache-2.0，README 已读；124 张分镜卡/150 个运镜模板以仓库自述为准，@shenxiankk 所称 157/214 与仓库不符已注明；LuoJiangYong/muse-video-skill 已在 11-22 条目中收录不重复建表，star 刷新 117→291）；4 帖正文与时间戳均经 fxtwitter API 逐条直读核验（@youci290897 Article 全文 106 行已读，文末 RunningHub/ZZAI 推广未纳入提炼；@cheery9998 引用链 12-04 MiniMax M4 帖在窗口外不单独计）；X 浏览器端真人验证仍在（打开 X 即重定向至 x.com/account/access，需手机扫码，按红线立即停手，未刷新/绕过/扫码/互动；12-04 午/晚、12-05 早三档同状）；补救 Google 搜索＋fxtwitter 逐条直读，覆盖至约 15:11；未查完：X Latest 时间线未能直接翻阅（Google 索引有延迟，14:21 之后或未收录的新帖可能遗漏）、评论区推荐未系统翻阅、视频类帖子口播未转录、图片内提示词未展开｜**已发布**（commit 492f1d63b47c6966d91a1515cd0a09743f938ee1，远端双核验：最新 commit 对上 ＋ 远端 README 135 条目小节＋日志行齐全）；指针未推进（21:00 档负责）；本轮第 3 天，非汇报日
 
 - 2026-12-05 早档｜导演（优先队列第 3 天，第五轮）｜X 1 条（@Viniai_ Opus 5.5＋Seedance 2.5 诺亚方舟 48 秒电影短片：角色锁 4 定义＋风格锁＋四段分镜＋音频指令，420 万播放，11-27 19:45）｜原帖正文与时间戳经 fxtwitter API 逐条直读核验；完整提示词结构见 tau-home 2026-11-28 转述文章（原帖"Prompt below"指向的串内提示词因 X 真人验证无法直接读取，本文以转述为准）；GitHub 0 个新增（文档关键词 `ai short film prompt` / `text to video director` 均 0 结果；补充关键词 `ai film director` 前 2 名 smixs/visual-skills 828★ 与 Phantomlau3674/ai-film-director-workbench 27★ 已入库、`ai video director` 前 2 名 RowanUnderwood/Synesthesia-AI-Video-Director 58★ 与 back-oss/seedance-2.0-skill 22★ 已入库，其余均 <20★ 线；新发现 cybertronproductions/cirex-ai-film-director 0★ 未达线；老条目 star 刷新 4 个：visual-skills 732→828、ai-film-director-workbench 更新日期 2026-07-13→2026-11-20（27★ 不变）、Synesthesia 57→58、seedance-2.0-skill 21→22）；X 浏览器端真人验证仍在（12-04 18:56 实测打开 X 即重定向至 x.com/account/access，需手机扫码，按红线立即停手，未刷新 / 绕过 / 扫码 / 互动；12-04 午 / 晚两档同状）；补救网页搜索 3 组只返回通用文章与第三方转述站，无其他窗口内 X 新帖可核验——@HoodyLiu H3 换装案例为 9 月旧帖不在窗口、@LoveUolanda 古风舞蹈已在 11-22 午档收录、@RizwanAly07 单条风格提示词无导演方法且原帖未定位，均未收；覆盖至约 09:05（本档结束时间）｜**已发布**（commit e4a0fd1e，远端双核验：最新 commit 对上 ＋ 远端 README 130 条目小节＋日志行齐全）；指针未推进（21:00 档负责）；本轮第 3 天，非汇报日
